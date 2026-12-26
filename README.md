@@ -113,9 +113,25 @@ Fahrenheit and update times are in `Watchy_7SEG_Sync/options.h`.
 
     build/portal build/screens
 
+## License
+
+[MIT](LICENSE): use, change, share or sell this however you like. Just keep the copyright
+notice. You don't need to ask.
+
+A few files here were made by others and keep their own licenses:
+
+| Part | License |
+|---|---|
+| `DSEG7_*.h`, made from the [DSEG fonts](https://github.com/keshikan/DSEG) by keshikan | [SIL OFL 1.1](licenses/DSEG-OFL-1.1.txt) |
+| `lib/Rtc_Pcf8563` by Joe Robertson | [LGPL 3.0 or later](lib/Rtc_Pcf8563/COPYING.LESSER) |
+
+**If you share a compiled `.bin`:** the build pulls in GxEPD2 and DS3232RTC, which are
+GPL 3.0. That makes the compiled firmware as a whole subject to GPL 3.0, so offer the
+matching source code with it, for example by linking to your repo.
+
 ## Credits
 
 - 7_SEG face and Watchy library: [SQFMI](https://github.com/sqfmi/Watchy), MIT
 - [MiteOS](https://github.com/Adammantium/MiteOS) by Adammantium inspired many features.
-  It has no licence, so no code was copied. The phone protocol follows its Apache-2.0
+  It had no license when this was written, so no code was copied. The phone protocol follows its Apache-2.0
   companion app.
